@@ -1,4 +1,4 @@
-This Wiki describes the different parts of the current version of DAISEE prototype.
+This Wiki (in progress) describes the different parts of the current version of DAISEE prototype.
 
 1. [DAISEE](https://github.com/DAISEE/Prototypes/wiki/1.-DAISEE)
     * Goals and hypothesis
@@ -11,4 +11,3 @@ This Wiki describes the different parts of the current version of DAISEE prototy
     * Applications
 4. [Energy transactions](https://github.com/DAISEE/Prototypes/wiki/4.-Energy-transactions)
 
-(_Documentation in progress_)
